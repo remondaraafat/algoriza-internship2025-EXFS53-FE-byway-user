@@ -1,16 +1,42 @@
-# React + Vite
+# 🎓 Byway — Online Course Platform (React Frontend)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Learner-facing frontend for **Byway**, an online course platform: sign up / sign in (including Google, Facebook and Microsoft), browse courses and view course details.
 
-Currently, two official plugins are available:
+> Built during my full-stack internship (AZM Squad / Algoriza internship program, 2025).
+> Backend (ASP.NET Core): [algoriza-internship2025-EXFS53-BE-byway](https://github.com/remondaraafat/algoriza-internship2025-EXFS53-BE-byway)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Sign up / sign in with email or social providers (Google, Facebook, Microsoft)
+- JWT handling: token storage and decoding, authenticated requests through an Axios instance
+- Course list and course detail pages, reusable course cards and learner reviews
+- Global state with **Jotai** atoms (`authAtom`, `courseAtom`)
+- Responsive UI with **Tailwind CSS v4**
 
-## Expanding the ESLint configuration
+## 🛠 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+`React 19` · `Vite` · `React Router 7` · `Jotai` · `Axios` · `Tailwind CSS 4` · `ESLint`
+
+## 📁 Structure
+
+```
+src/
+├── pages/        # SignIn, SignUp, Courses, CourseDetail
+├── Componenets/  # Nav, Footer, CourseCard, InputField, SocialButton, LearnerReviews
+├── services/     # axiosInstance, authService, courseService, tokenUtils
+├── atoms/        # Jotai state
+├── models/ · utils/ · data/
+```
+
+## 🚀 Getting Started
+
+```bash
+git clone https://github.com/remondaraafat/algoriza-internship2025-EXFS53-FE-byway-user.git
+cd algoriza-internship2025-EXFS53-FE-byway-user
+npm install
+npm run dev
+```
+
+The API base URL is set in `src/services/axiosInstance.js`. Change it to `https://localhost:<port>/` to use a local backend.
